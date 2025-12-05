@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login Page</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="login-bg">
+
+  <div class="login-box">
+      <h2>Login</h2>
+      <input type="text" id="username" placeholder="Enter Username">
+      <br></br>
+      <input type="password" id="password" placeholder="Enter Password">
+      <br> </br>
+      <a href="#"> Forgot Password</a>
+      <br></br>
+      <button onclick="login()">Login</button>
+      <div class="register-link">
+        <p>Dont have an account? <a href="#"> Register</a></p>
+     
+  </div>
+
+  <script>
+      function login() {
+          let user = document.getElementById("username").value;
+          let pass = document.getElementById("password").value;
+
+          if (user === "Welcome" && pass === "1234") {
+              window.location.href = "student.html";   // Go to next page
+          } else {
+              alert("Invalid Login!");
+          }
+      }
+  </script>
+
+</body>
+</html>
